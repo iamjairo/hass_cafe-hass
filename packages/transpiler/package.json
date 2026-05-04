@@ -26,7 +26,7 @@
     "elkjs": "^0.11.0",
     "graphlib": "^2.1.8",
     "js-yaml": "^4.1.0",
-    "uuid": "^13.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
